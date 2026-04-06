@@ -8,3 +8,13 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+/* app/assets/stylesheets/application.css */
+
+.coach-input {
+  min-width: 400px; /* Macht das Feld breiter */
+  border: 2px solid #007bff; /* Ein bisschen Fokus-Farbe */
+}
+
+.italic {
+  font-style: italic;
+}
